@@ -7,23 +7,21 @@ in
       feh
       mpv
       brave
-      (equibop.overrideAttrs {
-        equicord = pkgs.equicord;
-      }) #Modified Vesktop Client
       prismlauncher
       (discord.override {
         # withOpenASAR = true; # can do this here too
-        withVencord = true;
+        #withVencord = true;
       })
       pavucontrol
       mangohud
       ffmpeg
       mediainfo
       thunderbird
-      #bitwarden-desktop
+      bitwarden-desktop
       easyeffects
       man-pages
       man-pages-posix
       chatterino7
+      sops
     ]
     ++ [scrcpy]

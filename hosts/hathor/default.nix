@@ -22,11 +22,6 @@ in
       inputs.dms-plugins.nixosModules.default
       inputs.hjem.nixosModules.default
       {
-        imports = [inputs.aagl.nixosModules.default];
-        nix.settings = inputs.aagl.nixConfig;
-        programs.honkers-railway-launcher.enable = true;
-      }
-      {
         imports = [inputs.spicetify.nixosModules.default];
         programs.spicetify = {
           enable = true;

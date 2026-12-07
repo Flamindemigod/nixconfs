@@ -37,7 +37,7 @@
       action = "screenshot";
     };
     "MOD+V" = {
-      action = "toggle-window-floating";
+      spawn = ["/usr/bin/env" "sh" "-c" "niri msg action toggle-windowed-fullscreen && niri msg action toggle-window-floating"];
     };
     "MOD+F" = {
       action = "maximize-column";
