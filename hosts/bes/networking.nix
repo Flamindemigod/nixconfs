@@ -7,7 +7,7 @@
   networking.firewall = {
     enable = true;
     allowedTCPPorts = [53 80 443 5055 25565 25564 25566 35722 3000];
-    allowedUDPPorts = [53 39001];
+    allowedUDPPorts = [53 39001 1900];
     allowedUDPPortRanges = [
       {
         from = 4000;

@@ -18,12 +18,12 @@ in {
     ../../modules/tmux.nix
     ../../modules/nvf.nix
     ./home.nix
-    ../../pkgs/holo.nix
-    ../../pkgs/meowderator.nix
     ../../modules/mail.nix
     ../../modules/minecraft.nix
     ../../modules/nixarr.nix
     ../../modules/dns.nix
+    ../../pkgs/holo.nix
+    ../../pkgs/meowderator.nix
   ];
 
   boot.loader.systemd-boot.enable = true;

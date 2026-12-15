@@ -7,33 +7,25 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
+<<<<<<< HEAD
         "lastModified": 1796063232,
         "narHash": "sha256-UGBARfyAqCQvk03iwCI/ggFlwtpkq+4s/eIrNWTGaNQ=",
         "owner": "ezKEa",
         "repo": "aagl-gtk-on-nix",
         "rev": "275cbef41d3967377bb8a7c8074ef0469141f4f4",
+=======
+        "lastModified": 1796565028,
+        "narHash": "sha256-JcQeHIvhEH26yc104/UmbboqOm4TZNsNpwoYXNw+egg=",
+        "owner": "ezKEa",
+        "repo": "aagl-gtk-on-nix",
+        "rev": "cafa641552c369d14788cc95f6673cbdd0a3fbe6",
+>>>>>>> 15f89cb (Update flake, fix holo and meowderator and nixarr fixes)
         "type": "github"
       },
       "original": {
         "owner": "ezKEa",
         "repo": "aagl-gtk-on-nix",
         "type": "github"
-      }
-    },
-    "blobs": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1604995301,
-        "narHash": "sha256-wcLzgLec6SGJA8fx1OEN1yV/Py5b+U5iyYpksUY/yLw=",
-        "owner": "simple-nixos-mailserver",
-        "repo": "blobs",
-        "rev": "2cccdf1ca48316f2cfd1c9a0017e8de5a7156265",
-        "type": "gitlab"
-      },
-      "original": {
-        "owner": "simple-nixos-mailserver",
-        "repo": "blobs",
-        "type": "gitlab"
       }
     },
     "dank-qml-common": {
@@ -78,11 +70,19 @@
         "nixpkgs": "nixpkgs_3"
       },
       "locked": {
+<<<<<<< HEAD
         "lastModified": 1796063480,
         "narHash": "sha256-6JBHEFif9eAZdOS5kwt661dmbJyKK3mBOdx3+moTLa0=",
         "owner": "AvengeMedia",
         "repo": "dms-plugin-registry",
         "rev": "7496d9f7d8dbc4754d9de9e4b0195209ddf4b038",
+=======
+        "lastModified": 1796616512,
+        "narHash": "sha256-4zj8QoPHKmbtkCKue+WOYVXeGo24o3bLEr96LzAxdiw=",
+        "owner": "AvengeMedia",
+        "repo": "dms-plugin-registry",
+        "rev": "f845a29fabb365ce7e01eee9142904ea9b949190",
+>>>>>>> 15f89cb (Update flake, fix holo and meowderator and nixarr fixes)
         "type": "github"
       },
       "original": {
@@ -139,6 +139,7 @@
         "url": "https://git.lix.systems/lix-project/flake-compat.git"
       }
     },
+<<<<<<< HEAD
     "flake-compat_4": {
       "flake": false,
       "locked": {
@@ -180,6 +181,8 @@
         "type": "github"
       }
     },
+=======
+>>>>>>> 15f89cb (Update flake, fix holo and meowderator and nixarr fixes)
     "hjem": {
       "inputs": {
         "nixpkgs": [
@@ -247,11 +250,19 @@
         "xwayland-satellite-unstable": "xwayland-satellite-unstable"
       },
       "locked": {
+<<<<<<< HEAD
         "lastModified": 1795996529,
         "narHash": "sha256-ylijm715W8AEEvy8QAZUhtFol2zv80rZ2F4LjjUioyk=",
         "owner": "epireyn",
         "repo": "niri-flake",
         "rev": "155c82341c41b817e95435c7f3471007a52ce279",
+=======
+        "lastModified": 1796490709,
+        "narHash": "sha256-udbKk7K4WX0b6mkzCfjx0geyGbvzbwIO2LUTBuHqScQ=",
+        "owner": "epireyn",
+        "repo": "niri-flake",
+        "rev": "f8053dcb51c6f16ba315c34054fbd508a8c25433",
+>>>>>>> 15f89cb (Update flake, fix holo and meowderator and nixarr fixes)
         "type": "github"
       },
       "original": {
@@ -280,11 +291,19 @@
     "niri-unstable": {
       "flake": false,
       "locked": {
+<<<<<<< HEAD
         "lastModified": 1795852143,
         "narHash": "sha256-V9KPVcz3r5dfV6igWF5YJoffyVZhBt6V/AnqVJ3nMk0=",
         "owner": "niri-wm",
         "repo": "niri",
         "rev": "0e0d706c3bb7efec978ae4d16190a1c85755dbea",
+=======
+        "lastModified": 1796448630,
+        "narHash": "sha256-rKSRxjoZk2/zxcRRtRphn3NBBWdL0EUBbnVj4qAfi2Q=",
+        "owner": "niri-wm",
+        "repo": "niri",
+        "rev": "cdd93aa124872d7e6e13a8bac95522e688d7583d",
+>>>>>>> 15f89cb (Update flake, fix holo and meowderator and nixarr fixes)
         "type": "github"
       },
       "original": {
@@ -319,11 +338,19 @@
         "nixpkgs": "nixpkgs_6"
       },
       "locked": {
+<<<<<<< HEAD
         "lastModified": 1795958226,
         "narHash": "sha256-cwreYPsXjb0jPbE1BJAugOc+xXi4UfH6U3WLJJ3NBdU=",
         "owner": "NixOS",
         "repo": "nixos-hardware",
         "rev": "ea392e95934155edf72f1caece1d6ba4d05cbcbb",
+=======
+        "lastModified": 1796585350,
+        "narHash": "sha256-Dk0+iKrFuEIWe8OwbFun2M5pZ5+ddsqcqAa0bO6/alk=",
+        "owner": "NixOS",
+        "repo": "nixos-hardware",
+        "rev": "14eac95b1e36fede3d2c7e4f4c659b2ceb5307c1",
+>>>>>>> 15f89cb (Update flake, fix holo and meowderator and nixarr fixes)
         "type": "github"
       },
       "original": {
@@ -335,11 +362,19 @@
     },
     "nixpkgs": {
       "locked": {
+<<<<<<< HEAD
         "lastModified": 1794042290,
         "narHash": "sha256-ziZn2PvCJE5JEEpqTdxXwJpPB+L3YqoCpTAMCzyaP3U=",
         "owner": "nixos",
         "repo": "nixpkgs",
         "rev": "f4a03c008967841f2a0b3cb7c436fc6fc31671f6",
+=======
+        "lastModified": 1795911899,
+        "narHash": "sha256-OKvZpNQnLc24N/vuklyiHDYmFT4ZQRb5b3Rovh1/Hkg=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
+>>>>>>> 15f89cb (Update flake, fix holo and meowderator and nixarr fixes)
         "type": "github"
       },
       "original": {
@@ -351,27 +386,43 @@
     },
     "nixpkgs-stable": {
       "locked": {
+<<<<<<< HEAD
         "lastModified": 1795963614,
         "narHash": "sha256-n1a5xx+EsopmJXtW7iCKm/ZdWxndx4FJT8ZFpGbvkXo=",
         "owner": "NixOS",
         "repo": "nixpkgs",
         "rev": "9aa1957a97793db1ac0df0b9f6a9d1da286a24f9",
+=======
+        "lastModified": 1796288735,
+        "narHash": "sha256-T8KUB70oTLD9fjeCP0yS2gNVD4FiVTParnFUtZy42oI=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "dd3cfcafd3168dacca0c76edcb40f60247041ade",
+>>>>>>> 15f89cb (Update flake, fix holo and meowderator and nixarr fixes)
         "type": "github"
       },
       "original": {
         "owner": "NixOS",
-        "ref": "nixos-26.05",
+        "ref": "nixos-26.11",
         "repo": "nixpkgs",
         "type": "github"
       }
     },
     "nixpkgs_10": {
       "locked": {
+<<<<<<< HEAD
         "lastModified": 1795761588,
         "narHash": "sha256-ezVcMHqgm9JpcUJTp2LqhdBJ52vlvU2Xkl9SobPzJFk=",
         "rev": "78cc855faf4382e44b781c23bf9f456b924ef0e2",
         "type": "tarball",
         "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1131287.78cc855faf43/nixexprs.tar.xz"
+=======
+        "lastModified": 1796087880,
+        "narHash": "sha256-F5k2iGWFHyuGmoT591I+1h26ZbdInh3jETd62cCn8W4=",
+        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+        "type": "tarball",
+        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1133805.c555305170f8/nixexprs.tar.xz"
+>>>>>>> 15f89cb (Update flake, fix holo and meowderator and nixarr fixes)
       },
       "original": {
         "type": "tarball",
@@ -409,11 +460,19 @@
     },
     "nixpkgs_4": {
       "locked": {
+<<<<<<< HEAD
         "lastModified": 1795911899,
         "narHash": "sha256-OKvZpNQnLc24N/vuklyiHDYmFT4ZQRb5b3Rovh1/Hkg=",
         "owner": "NixOS",
         "repo": "nixpkgs",
         "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
+=======
+        "lastModified": 1796087880,
+        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+>>>>>>> 15f89cb (Update flake, fix holo and meowderator and nixarr fixes)
         "type": "github"
       },
       "original": {
@@ -454,11 +513,19 @@
     },
     "nixpkgs_7": {
       "locked": {
+<<<<<<< HEAD
         "lastModified": 1795911899,
         "narHash": "sha256-OKvZpNQnLc24N/vuklyiHDYmFT4ZQRb5b3Rovh1/Hkg=",
         "owner": "NixOS",
         "repo": "nixpkgs",
         "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
+=======
+        "lastModified": 1796087880,
+        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+>>>>>>> 15f89cb (Update flake, fix holo and meowderator and nixarr fixes)
         "type": "github"
       },
       "original": {
@@ -504,11 +571,19 @@
         "nixpkgs": "nixpkgs_8"
       },
       "locked": {
+<<<<<<< HEAD
         "lastModified": 1795910339,
         "narHash": "sha256-q46KN+QmrbACln5iX/I7V7Ho6oQLKJmSK2CLc0SZmxs=",
         "owner": "NotAShelf",
         "repo": "nvf",
         "rev": "36c2bc3995208871b1e631a82ab078770c6d6ee1",
+=======
+        "lastModified": 1796224063,
+        "narHash": "sha256-2+JsZxR3GzRDrThGKZOyG+LMeAfH0stib7RLyY8xbZ0=",
+        "owner": "NotAShelf",
+        "repo": "nvf",
+        "rev": "9dc5dde27c3b41162f0762d6ad216e611c323379",
+>>>>>>> 15f89cb (Update flake, fix holo and meowderator and nixarr fixes)
         "type": "github"
       },
       "original": {
@@ -532,7 +607,6 @@
         "nixos-hardware": "nixos-hardware",
         "nixpkgs": "nixpkgs_7",
         "nvf": "nvf",
-        "simple-nixos-mailserver": "simple-nixos-mailserver",
         "sops-nix": "sops-nix",
         "spicetify": "spicetify"
       }
@@ -558,6 +632,7 @@
         "type": "github"
       }
     },
+<<<<<<< HEAD
     "simple-nixos-mailserver": {
       "inputs": {
         "blobs": "blobs",
@@ -582,16 +657,26 @@
         "type": "gitlab"
       }
     },
+=======
+>>>>>>> 15f89cb (Update flake, fix holo and meowderator and nixarr fixes)
     "sops-nix": {
       "inputs": {
         "nixpkgs": "nixpkgs_9"
       },
       "locked": {
+<<<<<<< HEAD
         "lastModified": 1795471345,
         "narHash": "sha256-2p8/wnENYHU2Z79Ir/rpq+V1sMI9mSD6xGAlvlbVBUY=",
         "owner": "Mic92",
         "repo": "sops-nix",
         "rev": "d5abe5e53200ad48254e8e6bd95e6cef94e66577",
+=======
+        "lastModified": 1796436265,
+        "narHash": "sha256-FvrkC+tXHYwaAMUzBfKDwbQIvxBHfwhRmUEOt8Tr8gc=",
+        "owner": "Mic92",
+        "repo": "sops-nix",
+        "rev": "c60841d57ffe90c58b845298e873b63cca15afdd",
+>>>>>>> 15f89cb (Update flake, fix holo and meowderator and nixarr fixes)
         "type": "github"
       },
       "original": {
@@ -606,11 +691,19 @@
         "systems": "systems"
       },
       "locked": {
+<<<<<<< HEAD
         "lastModified": 1795957637,
         "narHash": "sha256-2AroVpW5jNnBG9Skn4EkVDOzjWXpvCBQ1M9ViRSzabE=",
         "owner": "Gerg-L",
         "repo": "spicetify-nix",
         "rev": "3cb852d34b623d347406e221ea0ca22d34548495",
+=======
+        "lastModified": 1796562189,
+        "narHash": "sha256-0k9qDhBBmtW00gO8/4ad3su0YPDkk+fj4J8Dkh0DV+M=",
+        "owner": "Gerg-L",
+        "repo": "spicetify-nix",
+        "rev": "a14e0837b28bfcb8ba2fffde0f8d74a114a54cc9",
+>>>>>>> 15f89cb (Update flake, fix holo and meowderator and nixarr fixes)
         "type": "github"
       },
       "original": {
@@ -711,11 +804,19 @@
     "xwayland-satellite-unstable": {
       "flake": false,
       "locked": {
+<<<<<<< HEAD
         "lastModified": 1794832012,
         "narHash": "sha256-7NKGOO1TFK1g24FgcG75QrU3YN6VvWIGXVVPsoXdqQk=",
         "owner": "Supreeeme",
         "repo": "xwayland-satellite",
         "rev": "79aaba68930a674540f7deac8a5dd6106cf15dd7",
+=======
+        "lastModified": 1796393091,
+        "narHash": "sha256-nmm7DKUPohJNQEir6AKJ/M8jroQFXGev0RvDJ3x+F8w=",
+        "owner": "Supreeeme",
+        "repo": "xwayland-satellite",
+        "rev": "6f6b617966b81e097f60b0ab81a6aa7ada3dfff5",
+>>>>>>> 15f89cb (Update flake, fix holo and meowderator and nixarr fixes)
         "type": "github"
       },
       "original": {

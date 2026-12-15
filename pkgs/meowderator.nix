@@ -6,20 +6,24 @@
   python = pkgs.python313;
   pip = python.pkgs;
 
+  disnake_pypi = pip.buildPythonPackage rec {
+    pname = "disnake";
+    version = "2.12.2";
+    doCheck = false;
+    format = "wheel";
+    src = pkgs.fetchurl {
+      url = "https://files.pythonhosted.org/packages/e7/7f/e87b988c8b1372a211ecea08314ddb9be6cff28189425b01217a0561898e/disnake-2.12.2-py3-none-any.whl";
+      hash = "sha256-vypOwZIzF5aysWwTRNVWzhBPqbMUSq7P8J+WaAqfo0g=";
+    };
+    propagatedBuildInputs = with pip; [
+      aiohttp
+      yarl
+      typing-extensions
+    ];
+  };
   venv = python.withPackages (ps:
     with ps; [
-      (disnake.overrideAttrs (old: {
-        version = "2.12.1";
-        src = pkgs.fetchFromGitHub {
-          owner = "DisnakeDev";
-          repo = "disnake";
-          rev = "v2.12.1";
-          hash = "sha256-0tFd8GXdUM2Pja/9UHGJ1V0i3BEabUhR/7BnM2OCebc=";
-        };
-        nativeBuildInputs = (old.nativeBuildInputs or []) ++ [ps.hatchling ps.hatch-vcs ps.versioningit];
-        dependencies = [ps.typing-extensions];
-        dontCheckRuntimeDeps = true;
-      }))
+      disnake_pypi
       typing-extensions
     ]);
   meowSrc = "/srv/Meowderator";

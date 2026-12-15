@@ -39,20 +39,25 @@
     };
   };
 
+  disnake_pypi = pip.buildPythonPackage rec {
+    pname = "disnake";
+    version = "2.12.2";
+    doCheck = false;
+    format = "wheel";
+    src = pkgs.fetchurl {
+      url = "https://files.pythonhosted.org/packages/e7/7f/e87b988c8b1372a211ecea08314ddb9be6cff28189425b01217a0561898e/disnake-2.12.2-py3-none-any.whl";
+      hash = "sha256-vypOwZIzF5aysWwTRNVWzhBPqbMUSq7P8J+WaAqfo0g=";
+    };
+    propagatedBuildInputs = with pip; [
+      aiohttp
+      yarl
+      typing-extensions
+    ];
+  };
+
   venv = python.withPackages (ps:
     with ps; [
-      (disnake.overrideAttrs (old: {
-        version = "2.12.0";
-        src = pkgs.fetchFromGitHub {
-          owner = "DisnakeDev";
-          repo = "disnake";
-          rev = "v2.12.0";
-          hash = "sha256-wNq5r5Roos6jopnVHCDArOPQbDhcDxjry7STnxXqG00=";
-        };
-        nativeBuildInputs = (old.nativeBuildInputs or []) ++ [ps.hatchling ps.hatch-vcs ps.versioningit];
-        dependencies = [ps.typing-extensions];
-        dontCheckRuntimeDeps = true;
-      }))
+      disnake_pypi
       audioop-lts
       typing-extensions
       edge_tts
@@ -81,7 +86,8 @@ in {
     script = ''
       ${venv}/bin/python ${holoSrc}/bot_new.pyw
     '';
-    path = [venv];
+    path = [venv pkgs.ffmpeg];
+    environment.OPUS_LIBRARY = "${pkgs.libopus}/lib/libopus.so.0";
     serviceConfig = {
       Restart = "always";
       WorkingDirectory = "/srv/Holo";
